@@ -1,0 +1,5 @@
+dog.jpeg|a dog playing in the park
+cat.jpeg|a cat sitting on a sofa
+car.jpeg|a red car on the road
+person.jpeg|a person walking on the street
+bike.jpeg|a bike parked near a building
